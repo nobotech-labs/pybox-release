@@ -1,6 +1,10 @@
-# Pybox Releases
+# Pybox IDE
 
-Official binary releases and installers for **Pybox**, the lightweight, high-performance desktop IDE for Python, Django and FastAPI.
+**Pybox IDE** is a lightweight Python IDE: a native desktop code studio for Python, Django, FastAPI and Flask with basedpyright, Ruff, debugpy and pytest built in.
+
+**[Official website: nobotech.org/pybox](https://nobotech.org/pybox)** • **[Latest release](https://github.com/nobotech-labs/pybox-release/releases/latest)** • **[Nobotech](https://nobotech.org)**
+
+This repository hosts the official binary releases and installers for Pybox IDE.
 
 ## Download
 
