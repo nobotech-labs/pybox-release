@@ -1,6 +1,6 @@
 # Pybox IDE
 
-**Pybox IDE** is a lightweight Python IDE: a native desktop code studio for Python, Django, FastAPI and Flask with basedpyright, Ruff, debugpy and pytest built in.
+**Pybox IDE** is a lightweight Python IDE for Windows: a native desktop code studio for Python, Django, FastAPI and Flask with basedpyright, Ruff, debugpy and pytest built in.
 
 **[Official website: nobotech.org/pybox](https://nobotech.org/pybox)** • **[Latest release](https://github.com/nobotech-labs/pybox-release/releases/latest)** • **[Nobotech](https://nobotech.org)**
 
@@ -13,11 +13,10 @@ Get the latest version from the [Releases](https://github.com/nobotech-labs/pybo
 | Platform | File |
 |---|---|
 | Windows (x64) | `Pybox_<version>_x64-setup.exe` |
-| Linux (Debian / Ubuntu, x64) | `pybox_<version>_amd64.deb` |
 
 ## Requirements
 
-- Windows 10 / 11 (x64), or a Debian-based Linux (x64)
+- Windows 10 / 11 (x64). A Linux build is planned for a later release.
 - Python 3 for running Python projects
 
 ## For the app
